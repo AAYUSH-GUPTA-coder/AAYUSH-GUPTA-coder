@@ -30,7 +30,7 @@
 
 <h3 align="left">Projects</h3>
 
-- <a href="https://settlex.fi/" target="blank">SettleX.fi</a> Is the CLS of crypto, a cross-chain clearing and settlement layer purpose-built for institutions. We reduce bridging and rebalancing costs for intent and solver networks, market makers, and liquidity providers through netting.
+- <a href="https://settlex.fi/" target="blank">SettleX.fi</a> is the CLS of crypto, a cross-chain clearing and settlement layer purpose-built for institutions. We reduce bridging and rebalancing costs for intent and solver networks, market makers, and liquidity providers through netting.
 
   Our infrastructure is chain-agnostic, confidential, and compliant, eliminating the need to move gross capital across bridges.
 
@@ -43,6 +43,10 @@
   • Grants: Axelar and Base.
   
   • Partners: Concero, Axelar, Avail, Fairblock, Forta.
+
+
+- <a href="https://usemonoma.com/" target="blank">Monoma</a>: Company brain that evolves with every action. Work doesn't end at “here's what to do”.
+Monoma maps how your tickets, PRs, docs, and people connect, then drafts the next actions across tools. Scoped to your permissions. Approval-gated before every write.
   
 
 - <a href="https://aayush-ai-clone.fly.dev/" target="blank">Aayush AI Clone</a> Aayush AI Clone is an open source RAG powered AI assistant that can answer questions about my experience, projects, achievements, and technical expertise using my own knowledge base. Instead of relying on a fine tuned model, it retrieves only the most relevant information and generates grounded, context aware responses.
