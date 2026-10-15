@@ -11,8 +11,10 @@
 <p align="left"> <a href="https://twitter.com/aayush_gupta_ji" target="blank"><img src="https://img.shields.io/twitter/follow/aayush_gupta_ji?logo=twitter&style=for-the-badge" alt="aayush_gupta_ji" /></a> </p>
 
 - 🌱 I’m currently learning **AI Engineering, Solidity and Everything around EVM Smart contract**
-  
+
+<!---
 - 🤖 Curious about my background? **[Chat with my AI clone](https://aayush-ai-clone.fly.dev/)** - ask it anything about my experience, projects, or what I'm looking for.
+--->
 
 - 👨‍💻 All of my projects are available at [https://github.com/AAYUSH-GUPTA-coder](https://github.com/AAYUSH-GUPTA-coder)
 
@@ -38,7 +40,7 @@
   
   • Commercial: Signed LOIs with 2 leading solver networks that collectively bridge over $10B annually.
   
-  • Validation: Winner of Axelar Infinity Quest. Finalist at Base Batches. Runner-up at QuickNode Accelerator.
+  • Validation: Winner of Axelar Infinity Quest. Finalist at Base Batches. Runner-up at QuickNode Accelerator. Selected for Protocol Camp.
   
   • Grants: Axelar and Base.
   
