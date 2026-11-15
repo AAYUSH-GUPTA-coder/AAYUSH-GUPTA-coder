@@ -22,13 +22,15 @@
 
 - 📄 Resume [Notion Resume](https://buttercup-bard-08b.notion.site/GM-I-am-Aayush-Gupta-985800e316f4448aae5d5d88b01a164d) (Most Updated)
 
+- 📄 Product lead [PDF Resume](https://docs.google.com/document/d/1AAa_5kCSDpE4UubpoePvaYbKDrPWYV5ajMnVY75B6NU/edit?usp=drive_link)
+
 - 📄 Smart Contract Resume [PDF Resume](https://docs.google.com/document/d/1Sln2-QEIqQ_dJYcWXE5TKAHJpanrXJFpWizOTUBx8_0/edit?usp=sharing)
 
 - 📄 DevRel Resume [PDF Resume](https://docs.google.com/document/d/193C6nCUKaDppnJQgQp50_udr8NFwPU4VEgZxf8iFHz0/edit?usp=sharing)
 
 - 📄 Technical Writer Resume [PDF Resume](https://docs.google.com/document/d/1nCx3EZ-4TNSNkx8Qpd93jnVxY7lMcbSzCtO1s4ZwN-w/edit?usp=sharing)
 
-- 🌱 I’m currently looking for **Web3 Smart Contract Dev / AI Engineer / Technical Writer / DevRel Role**
+- 🌱 I’m currently looking for **Web3 AI Engineer / Web3 Developer / Product lead / DevRel Role**
 
 <h3 align="left">Projects</h3>
 
@@ -47,8 +49,15 @@
   • Partners: Concero, Axelar, Avail, Fairblock, Forta.
 
 
-- <a href="https://usemonoma.com/" target="blank">Monoma</a>: Company brain that evolves with every action. Work doesn't end at “here's what to do”.
-Monoma maps how your tickets, PRs, docs, and people connect, then drafts the next actions across tools. Scoped to your permissions. Approval-gated before every write.
+- <a href="https://usemonoma.com/" target="blank">Monoma</a>: Company brain that evolves with every action. Work doesn't end at “here's what to do”. Monoma maps how your tickets, PRs, docs, and people connect, then drafts the next actions across tools. Scoped to your permissions. Approval-gated before every write.
+  Traction:
+  
+  • Selected for Anthropic Startup Program.
+
+  • Selected for Altalab Cohort.
+
+
+- <a href="https://github.com/AAYUSH-GUPTA-coder/Kedia" target="blank">Kedia</a> is an AI agent that trades for profit 24/7 on HSKSwap, inside safety limits it can never break. It buys and sells when HSKSwap's price drifts away from the HashKey Exchange order book, and only when the gap beats fees and price impact. Your funds stay in a vault only you own. The agent's wallet can only request swaps, and the vault checks every trade on-chain against your rules, including a daily stop-loss, and reverts anything that breaks them. Steer it in plain English and sign the changes that matter. Built for the HSK Chain Horizon Hackathon. Try it live: [kedia-nu.vercel.app](https://kedia-nu.vercel.app)
   
 
 - <a href="https://aayush-ai-clone.fly.dev/" target="blank">Aayush AI Clone</a> Aayush AI Clone is an open source RAG powered AI assistant that can answer questions about my experience, projects, achievements, and technical expertise using my own knowledge base. Instead of relying on a fine tuned model, it retrieves only the most relevant information and generates grounded, context aware responses.
