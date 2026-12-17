@@ -34,6 +34,10 @@
 
 <h3 align="left">Projects</h3>
 
+- <a href="https://settleink.com/" target="blank">SettleInk</a>: SettleInk lets freelancers and businesses draft a contract with AI, get it signed on any device and settle the payment across borders. The DocuSign alternative built for the whole deal.
+
+- <a href="https://baskt.money/" target="blank">Baskt</a>: Baskt turns your stock picks into one token. Bundle Coinbase tokenized stocks on Base into a basket anyone eligible outside the US can buy with USDC, and earn 80% of every purchase fee. Every basket is backed by the real stock tokens, with rules locked into the contract.
+
 - <a href="https://settlex.fi/" target="blank">SettleX.fi</a> is the CLS of crypto, a cross-chain clearing and settlement layer purpose-built for institutions. We reduce bridging and rebalancing costs for intent and solver networks, market makers, and liquidity providers through netting.
 
   Our infrastructure is chain-agnostic, confidential, and compliant, eliminating the need to move gross capital across bridges.
